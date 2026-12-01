@@ -3,8 +3,8 @@ test('Learn soft assertions' ,async({page})=>{
 await page.goto('https://qapracticehub.com/#inputs');
 
 const headingValidate= page.getByRole('heading' ,{name:'Text Inputs'});
-//await expect.soft(headingValidate).toHaveText('Text Inputs');
-await expect.soft(headingValidate).toHaveText('Wrong heading');
+await expect.soft(headingValidate).toHaveText('Text Inputs');
+//await expect.soft(headingValidate).toHaveText('Wrong heading');
 
 
 const name=page.getByPlaceholder('Enter your name');
